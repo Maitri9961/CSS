@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+    }
+
+    .header {
+        background-color: #1f3c59;
+        padding: 12px 25px;
+        display: flex;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .logo img {
+        height: 60px;
+    }
+
+    .menu {
+        list-style: none;
+        display: flex;
+        gap: 25px;
+        margin: 0;
+        padding: 0;
+    }
+
+    .menu > li {
+        position: relative;
+        color: white;
+    }
+
+    .menu a {
+        color: white;
+        font-size: 13px;
+        text-decoration: none;
+        font-weight: 500;
+    }
+
+    /* Dropdown */
+    .dropdown {
+        display: none;
+        position: absolute;
+        top: 20px;
+        left: 0;
+        background: white;
+        padding: 5px 0;
+        min-width: 150px;
+        border-radius: 3px;
+        list-style: none;
+    }
+
+    .dropdown li a {
+        color: #1f3c59;
+        padding: 8px 12px;
+        display: block;
+    }
+
+    .dropdown li a:hover {
+        background: #e5e5e5;
+    }
+
+    .menu li:hover .dropdown {
+        display: block;
+    }
+
+    .right-section {
+        margin-left: auto;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        color: white;
+        font-size: 14px;
+    }
+
+    /* Search bar */
+    .search-box {
+        display: flex;
+        align-items: center;
+    }
+
+    .search-box input {
+        padding: 8px 12px;
+        width: 230px;
+        border-radius: 4px 0 0 4px;
+        border: none;
+    }
+
+    .search-box button {
+        padding: 8px 12px;
+        border: none;
+        background: white;
+        border-radius: 0 4px 4px 0;
+        cursor: pointer;
+        font-size: 16px;
+    }
+
+    /* Bell icon */
+    .bell {
+        font-size: 18px;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="header">
+
+    <!-- LOGO -->
+    <div class="logo">
+        <a href="https://antra.net">
+            <img src="antra-inc-logo.png" alt="Antra">
+        </a>
+    </div>
+
+    <!-- LEFT MENU -->
+    <ul class="menu">
+        <li><a href="#">NEWS</a></li>
+
+        <li>
+            <a href="#">ABOUT THE UNIVERSITY ▾</a>
+            <ul class="dropdown">
+                <li><a href="#">History</a></li>
+                <li><a href="#">Departments</a></li>
+            </ul>
+        </li>
+
+        <li>
+            <a href="#">TRAINING COURSES ▾</a>
+            <ul class="dropdown">
+                <li><a href="#">Java</a></li>
+                <li><a href="#">C#</a></li>
+                <li><a href="#">Web Dev</a></li>
+            </ul>
+        </li>
+
+        <li><a href="#">FOR COMPANIES</a></li>
+        <li><a href="#">FORUM</a></li>
+        <li><a href="#">CONTACTS</a></li>
+    </ul>
+
+    <!-- RIGHT SIDE -->
+    <div class="right-section">
+        <span>0</span>
+        <span class="bell">🔔</span>
+
+        <ul class="menu">
+            <li>
+                <a href="#">USER ▾</a>
+                <ul class="dropdown">
+                    <li><a href="#">Profile</a></li>
+                    <li><a href="#">Settings</a></li>
+                    <li><a href="#">Logout</a></li>
+                </ul>
+            </li>
+        </ul>
+
+        <!-- SEARCH BAR -->
+        <div class="search-box">
+            <input type="text" placeholder="Search...">
+            <button>🔍</button>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
